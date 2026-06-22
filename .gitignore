@@ -1,0 +1,11 @@
+﻿# AutoAPI
+outputs/
+*.pyc
+__pycache__/
+.pytest_cache/
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
