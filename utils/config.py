@@ -13,7 +13,7 @@ TEMPLATES_DIR = PROJECT_ROOT / "templates"
 # 默认：DeepSeek v4 Flash
 LLM_PROVIDER = os.getenv("AUTOAPI_LLM_PROVIDER", "deepseek")
 LLM_MODEL = os.getenv("AUTOAPI_LLM_MODEL", "deepseek-v4-flash")
-LLM_API_KEY = os.getenv("AUTOAPI_API_KEY", "sk-0373a4fec959492b99602a862d274553")
+LLM_API_KEY = os.getenv("AUTOAPI_API_KEY", "")
 LLM_API_BASE = os.getenv("AUTOAPI_API_BASE", "https://api.deepseek.com")
 LLM_TEMPERATURE = float(os.getenv("AUTOAPI_TEMPERATURE", "0.3"))
 LLM_MAX_TOKENS = int(os.getenv("AUTOAPI_MAX_TOKENS", "8192"))
